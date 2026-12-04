@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms bitcoin_and_beyond_reentrancy_blocked
+#print axioms bitcoin_and_beyond_underpaid_rejected
+#print axioms bitcoin_and_beyond_zero_owner_rejected
+#print axioms bitcoin_and_beyond_mint_preserves_cap
+#print axioms bitcoin_and_beyond_mint_conserves_supply_diff
+end LeanVerify
